@@ -136,8 +136,8 @@ impl HdrHistogram {
         while cur <= active_hi {
             let end = (cur + step - 1).min(active_hi);
             let mut sum = 0_u64;
-            for i in cur..=end {
-                sum += self.counts[i];
+            for &c in &self.counts[cur..=end] {
+                sum += c;
             }
             let lo_us = Self::bucket_lower_us(cur);
             let hi_us = Self::bucket_upper_us(end);

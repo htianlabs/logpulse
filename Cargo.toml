@@ -1,11 +1,11 @@
 [package]
 name = "logpulse"
-version = "0.1.0"
+version = "1.0.0"
 edition = "2021"
 authors = ["Hongliang Tian <hongliang@htianlabs.com>"]
 license = "MIT"
 description = "Zero-allocation multi-core JSONL access-log tail-latency (P50/P95/P99/P99.9) & anomaly analyzer CLI with HDR sub-bucket histograms."
-repository = "https://github.com/luck-tian/logpulse"
+repository = "https://github.com/htianlabs/logpulse"
 keywords = ["cli", "observability", "logs", "histogram", "performance"]
 categories = ["command-line-utilities", "development-tools::profiling"]
 
